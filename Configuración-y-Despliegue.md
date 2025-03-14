@@ -9,21 +9,16 @@
 -   **Instalar extensiones en VS Code:**
     - ES7+ React/Redux/React-Native snippets
     - EsLint
-
-- HTML CSS Support
-
-- npm Intellisense
-
-- Prettier - Code formatter
-
-- VSCode React Refactor
+    - HTML CSS Support
+    - npm Intellisense
+    - Prettier - Code formatter
+    - VSCode React Refactor
 
 
 ## Backend
 
-Instalar Visual Studio Code
-
-Instalar version Java 17 o superior
+- Instalar Visual Studio Code
+- Instalar version Java 17 o superior
 
 Instalar Docker engine y docker compose
 
