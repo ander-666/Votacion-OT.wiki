@@ -8,8 +8,7 @@
 
 -   **Instalar extensiones en VS Code:**
     - ES7+ React/Redux/React-Native snippets
-
-- EsLint
+    - EsLint
 
 - HTML CSS Support
 
