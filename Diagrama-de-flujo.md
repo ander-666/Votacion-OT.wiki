@@ -30,11 +30,11 @@ Las solicitudes que pasan la validación de Kong son redirigidas al backend Java
 
 _http://votacion-backend:8080/_
 
-El backend se encarga de manejar la lógica del sistema de votación, como guardar votos, validar si un usuario ya votó, y obtener resultados de las votaciones.
+El backend se encarga de manejar la lógica del sistema de votación, como guardar votos, validar si un usuario ya votó u obtener resultados de las votaciones.
 
 ## Interacción con la Base de Datos (Postgres SQL)
 El backend se conecta a la base de datos Postgres SQL para almacenar y recuperar datos relacionados con participantes del concurso, votos emitidos por usuarios o consultas con resultados de la votación.
 
 ## Devolución de la Respuesta al Frontend
-El backend responde con datos procesados que son devueltos al frontend a través de Kong API Gateway. El frontend muestra la información al usuario.
+El backend responde con datos procesados que son devueltos al frontend a través de Kong API Gateway y finalmente se muestra la información al usuario.
 
