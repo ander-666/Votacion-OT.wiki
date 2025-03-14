@@ -2,23 +2,23 @@
 
 ## Frontend
 
-Instalar node.js, actualmente la versión 22.14
+- Instalar node.js, actualmente la versión 22.14
 
-Instalar extensión "React Developer Tools" en el navegador.
+- Instalar extensión "React Developer Tools" en el navegador.
 
-Instalar extensiones en VS Code:
+- Instalar extensiones en VS Code:
 
-ES7+ React/Redux/React-Native snippets
+- ES7+ React/Redux/React-Native snippets
 
-EsLint
+- EsLint
 
-HTML CSS Support
+- HTML CSS Support
 
-npm Intellisense
+- npm Intellisense
 
-Prettier - Code formatter
+- Prettier - Code formatter
 
-VSCode React Refactor
+- VSCode React Refactor
 
 
 ## Backend
