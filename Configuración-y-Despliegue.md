@@ -18,20 +18,13 @@
 - Instalar Docker engine y docker compose
 - Instalar git
 - Instalar extensiones en Visual Studio Code:
-Extension pack de spring/springboot
-
-Extension pack de Java 
-
-Extension de docker
-
-Extension de docker compose
-
-Extension de GitHub pull requests
-
-Github Actions
-
-Prettier code formater
-
+    - Extension pack de spring/springboot
+    - Extension pack de Java 
+    - Extension de docker
+    - Extension de docker compose
+    - Extension de GitHub pull requests
+    - Github Actions
+    - Prettier code formater
 
 ## Clonar repositorio de GitHub en Visual Studio Core
 Utilizamos el comando:
