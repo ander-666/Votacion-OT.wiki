@@ -38,6 +38,7 @@ _cd Votacion-OT_
 ## Levantar servicios
 Ahora debemos levantar todos los contenedores necesarios (asegúrate de tener Docker y Docker Compose instalados).
 En la raíz del proyecto, deberías encontrar un archivo docker-compose.yml. Este archivo define todos los servicios que se ejecutan como contenedores, como la base de datos, el backend...
+
 Utilizamos el comando:
 
 _docker-compose up --build_
