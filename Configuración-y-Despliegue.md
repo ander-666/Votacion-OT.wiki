@@ -6,9 +6,8 @@
 
 - Instalar extensión "React Developer Tools" en el navegador.
 
-- Instalar extensiones en VS Code:
-
-*ES7+ React/Redux/React-Native snippets
+-   **Instalar extensiones en VS Code:**
+    - ES7+ React/Redux/React-Native snippets
 
 - EsLint
 
