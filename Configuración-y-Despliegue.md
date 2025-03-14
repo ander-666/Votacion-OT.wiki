@@ -29,8 +29,10 @@ Prettier code formater
 
 
 Clonar el repositorio de GitHub con el siguiente comando:
+
 _git clone https://github.com/tuusuario/Votacion-OT.git_
 Navegar a tu repositorio:
+
 _cd Votacion-OT_
  
 Ahora debemos levantar todos los contenedores necesarios (asegúrate de tener Docker y Docker Compose instalados).
@@ -38,5 +40,6 @@ Ahora debemos levantar todos los contenedores necesarios (asegúrate de tener Do
 En la raíz del proyecto, deberías encontrar un archivo docker-compose.yml. Este archivo define todos los servicios que se ejecutan como contenedores, como la base de datos, el backend...
 
 Para levantar todos los servicios, ejecuta:
+
 _docker-compose up --build_
 Esto construirá y levantará los contenedores definidos en el archivo docker-compose.yml.
