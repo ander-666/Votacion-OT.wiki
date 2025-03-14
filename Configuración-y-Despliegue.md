@@ -1,6 +1,6 @@
 # Requisitos previos
 
-## Para el frontend:
+## Frontend
 
 Instalar node.js, actualmente la versión 22.14
 
@@ -21,7 +21,7 @@ Prettier - Code formatter
 VSCode React Refactor
 
 
-## Para el backend:
+## Backend
 
 Instalar Visual Studio Code
 
@@ -48,16 +48,16 @@ Github Actions
 Prettier code formater
 
 
-## Clonar repositorio de GitHub
+## Clonar repositorio de GitHub en Visual Studio Core
 Utilizamos el comando:
 
-_git clone https://github.com/tuusuario/Votacion-OT.git_
+_git clone https://github.com/ander-666/Votacion-OT.git_
 
-Navegar a tu repositorio:
+Navegar a tu repositorio con el comando:
 
 _cd Votacion-OT_
 
-## Levantar servicios:
+## Levantar servicios
 Ahora debemos levantar todos los contenedores necesarios (asegúrate de tener Docker y Docker Compose instalados).
 En la raíz del proyecto, deberías encontrar un archivo docker-compose.yml. Este archivo define todos los servicios que se ejecutan como contenedores, como la base de datos, el backend...
 Utilizamos el comando:
