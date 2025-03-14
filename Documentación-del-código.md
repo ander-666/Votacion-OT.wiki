@@ -1,7 +1,7 @@
 # Backend
 En esta sección, se detalla la estructura del proyecto y el propósito de cada carpeta y archivo.
 
-## Carpetas y Archivos del Backend:
+## Carpetas y archivos del backend:
 ### controller/:
 
 Los controladores son responsables de manejar las solicitudes HTTP entrantes y retornar las respuestas adecuadas.
