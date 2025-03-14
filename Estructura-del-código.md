@@ -5,8 +5,8 @@ Gestión de la seguridad con JWT para la autenticación y autorización.
 
 Frontend:
 Desarrollado en React, que consume las API expuestas por el backend para mostrar los resultados de votación y permitir la interacción de los usuarios.
-API Gateway:
 
+API Gateway:
 Kong está configurado para manejar las solicitudes de los usuarios y enrutar las peticiones hacia los servicios adecuados (backend, autenticación).
 
 Base de Datos:
