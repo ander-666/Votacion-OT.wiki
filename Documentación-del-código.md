@@ -39,3 +39,42 @@ Contiene la clase que proporciona los métodos necesarios para generar, validar 
 
 Carpeta que contiene los scripts SQL necesarios para la inicialización de la base de datos.
 Se pueden incluir scripts para crear tablas, insertar datos iniciales, realizar migraciones, etc.
+
+
+# Frontend
+Este repositorio contiene el código del frontend de la plataforma de votación de OT. Está desarrollado con React, utiliza Vite para el bundling y Styled Components para los estilos. Se comunica con el backend a través de Kong API Gateway y gestiona la autenticación con Keycloak.
+
+## Estructura del Proyecto
+
+frontend/
+│── src/
+│   ├── components/  # Componentes reutilizables
+│   ├── pages/       # Páginas principales
+│   ├── hooks/       # Hooks personalizados
+│   ├── services/    # API Calls y lógica de negocio
+│   ├── styles/      # Estilos globales y themes
+│   ├── App.jsx      # Definición de rutas
+│   ├── main.jsx     # Punto de entrada
+│── public/          # Archivos estáticos
+│── package.json     # Dependencias y scripts
+│── vite.config.js   # Configuración de Vite
+
+## Principales Archivos y Componentes
+Principales Archivos y Componentes
+
+### main.jsx
+Este es el punto de entrada de la aplicación donde se renderiza el componente raíz.
+
+### App.jsx
+Define las rutas principales de la aplicación utilizando React Router.
+
+### api.js
+Maneja las peticiones a la API. Aquí se incluyen ejemplos de llamadas con autenticación.
+
+### ParticipantCard.jsx
+Componente que representa la tarjeta de cada participante en la votación.
+
+### useAuth.js
+Hook personalizado para manejar la autenticación del usuario.
+
+
