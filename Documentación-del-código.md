@@ -61,7 +61,7 @@ frontend/
 │── public/          # Archivos estáticos
 │── package.json     # Dependencias y scripts
 │── vite.config.js   # Configuración de Vite
-
+´´´
 
 ## Principales Archivos y Componentes
 Principales Archivos y Componentes
