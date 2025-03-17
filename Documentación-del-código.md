@@ -46,36 +46,88 @@ Este repositorio contiene el código del frontend de la plataforma de votación 
 
 ## Estructura del Proyecto
 
-- **frontend/**
-  - 📁 **src/**
-    - 📁 **components/** → Componentes reutilizables
-    - 📁 **pages/** → Páginas principales
-    - 📁 **hooks/** → Hooks personalizados
-    - 📁 **services/** → API Calls y lógica de negocio
-    - 📁 **styles/** → Estilos globales y themes
-    - 📄 **App.jsx** → Definición de rutas
-    - 📄 **main.jsx** → Punto de entrada
-  - 📁 **public/** → Archivos estáticos
-  - 📄 **package.json** → Dependencias y scripts
-  - 📄 **vite.config.js** → Configuración de Vite
+**frontend**/
+├── **src**/                     # Código fuente principal
+│   ├── **components/**          # 📦 Componentes reutilizables
+│   │   ├── **Header.jsx**       # 📌 Navbar principal de la aplicación
+│   │   ├── **Footer.jsx**       # 📌 Pie de página común en todas las páginas
+│   │   ├── **ParticipantCard.jsx**  # 📌 Tarjeta para mostrar participantes
+│   │   ├── **LoginPopup.jsx**   # 📌 Modal para autenticación de usuarios
+│   │   ├── **...**              # 📌 Otros componentes UI
+│   │
+│   ├── **pages/**              # 📄 Páginas principales de la aplicación
+│   │   ├── **Home.jsx**         # 🏠 Página de inicio
+│   │   ├── **Login.jsx**        # 🔐 Pantalla de inicio de sesión
+│   │   ├── **Register.jsx**     # 📝 Pantalla de registro de usuarios
+│   │   ├── **Resultados.jsx**   # 📊 Página con los resultados de votaciones
+│   │   ├── **...**              # 📄 Otras páginas
+│   │
+│   ├── **hooks/**               # ⚙️ Hooks personalizados
+│   │   ├── **useAuth.js**       # 🔑 Manejo de autenticación con Keycloak
+│   │   ├── **useFetch.js**      # 🔄 Hook reutilizable para llamadas a APIs
+│   │
+│   ├── **services/**            # 🔗 Gestión de llamadas a la API
+│   │   ├── **api.js**           # 🌍 Configuración de endpoints
+│   │   ├── **authService.js**   # 🔑 Funciones para autenticación y usuarios
+│   │   ├── **voteService.js**   # 🗳️ Lógica de votaciones
+│   │
+│   ├── **styles/**            # 🎨 Estilos globales y themes
+│   │   ├── **variables.css**    # 🌈 Definición de colores y estilos generales
+│   │   ├── **global.css**       # ✨ Estilos aplicados a toda la app
+│   │
+│   ├── **App.jsx**              # 🏠 Definición de rutas y estructura principal
+│   ├── **main.jsx**             # 🚀 Punto de entrada de la aplicación
+│
+├── **public/**                  # 📂 Archivos estáticos
+│   ├── **index.html**           # 📄 Página base HTML de React
+│   ├── **logo.png**             # 🖼️ Logo de la aplicación
+│
+├── **package.json**             # 📦 Dependencias y scripts
+├── **vite.config.js**           # ⚙️ Configuración de Vite
+
+## components/
+###Contiene componentes reutilizables, lo que permite que el código sea más modular y fácil de mantener.
+
+| Componente           | Descripción                                       |
+|----------------------|-------------------------------------------------|
+| `Header.jsx`        | Navbar con navegación entre páginas.            |
+| `Footer.jsx`        | Pie de página con información relevante.         |
+| `ParticipantCard.jsx` | Tarjeta de cada participante con su foto y datos. |
+| `LoginPopup.jsx`    | Modal emergente para iniciar sesión con Keycloak. |
 
 
-## Principales Archivos y Componentes
-Principales Archivos y Componentes
 
-### main.jsx
-Este es el punto de entrada de la aplicación donde se renderiza el componente raíz.
+## pages/
+### Contiene las páginas principales de la aplicación. Cada una de ellas representa una vista dentro de la app.
 
-### App.jsx
-Define las rutas principales de la aplicación utilizando React Router.
+| Componente           | Descripción                                       |
+|----------------------|-------------------------------------------------|
+| `Home.jsx`        | Página principal con resumen de información.          |
+| `Login.jsx`        | Página de autenticación para los usuarios.         |
+| `Register.jsx` | Pantalla de registro para nuevos usuarios. |
+| `Resultados.jsx`    | Página con los resultados de las votaciones. |
 
-### api.js
-Maneja las peticiones a la API. Aquí se incluyen ejemplos de llamadas con autenticación.
+## hooks/
+### Contiene hooks personalizados para encapsular lógica reutilizable.
 
-### ParticipantCard.jsx
-Componente que representa la tarjeta de cada participante en la votación.
+| Componente           | Descripción                                       |
+|----------------------|-------------------------------------------------|
+| `useAuth.js`        | Manejo de autenticación con Keycloak.          |
+| `useFetch.js`        | Hook reutilizable para hacer peticiones a la API.         |
 
-### useAuth.js
-Hook personalizado para manejar la autenticación del usuario.
+## services/
+### Contiene la lógica de interacción con la API para mantener un código más limpio.
 
+| Componente           | Descripción                                       |
+|----------------------|-------------------------------------------------|
+| `api.js`        | Configuración base de los endpoints de la API.          |
+| `authService.js`        | Funciones para autenticación (login, logout, obtener usuario).         |
+| `voteService.js` | Funciones para enviar y obtener votaciones. |
 
+## styles/
+### Contiene estilos globales de la aplicación.
+
+| Componente           | Descripción                                       |
+|----------------------|-------------------------------------------------|
+| `variables.css`        | Definición de colores y estilos globales.          |
+| `global.css`        | Estilos aplicados a toda la app.         |
