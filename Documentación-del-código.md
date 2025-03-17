@@ -46,22 +46,19 @@ Este repositorio contiene el código del frontend de la plataforma de votación 
 
 ## Estructura del Proyecto
 
-## 📂 Estructura del Proyecto - Frontend
+- **frontend/**
+  - 📁 **src/**
+    - 📁 **components/** → Componentes reutilizables
+    - 📁 **pages/** → Páginas principales
+    - 📁 **hooks/** → Hooks personalizados
+    - 📁 **services/** → API Calls y lógica de negocio
+    - 📁 **styles/** → Estilos globales y themes
+    - 📄 **App.jsx** → Definición de rutas
+    - 📄 **main.jsx** → Punto de entrada
+  - 📁 **public/** → Archivos estáticos
+  - 📄 **package.json** → Dependencias y scripts
+  - 📄 **vite.config.js** → Configuración de Vite
 
-```plaintext
-frontend/
-│── src/
-│   ├── components/  # Componentes reutilizables
-│   ├── pages/       # Páginas principales
-│   ├── hooks/       # Hooks personalizados
-│   ├── services/    # API Calls y lógica de negocio
-│   ├── styles/      # Estilos globales y themes
-│   ├── App.jsx      # Definición de rutas
-│   ├── main.jsx     # Punto de entrada
-│── public/          # Archivos estáticos
-│── package.json     # Dependencias y scripts
-│── vite.config.js   # Configuración de Vite
-´´´
 
 ## Principales Archivos y Componentes
 Principales Archivos y Componentes
