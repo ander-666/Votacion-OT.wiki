@@ -46,44 +46,38 @@ Este repositorio contiene el código del frontend de la plataforma de votación 
 
 ## Estructura del Proyecto
 
-**frontend**/
-├── **src**/                     # Código fuente principal
-│   ├── **components/**          # 📦 Componentes reutilizables
-│   │   ├── **Header.jsx**       # 📌 Navbar principal de la aplicación
-│   │   ├── **Footer.jsx**       # 📌 Pie de página común en todas las páginas
-│   │   ├── **ParticipantCard.jsx**  # 📌 Tarjeta para mostrar participantes
-│   │   ├── **LoginPopup.jsx**   # 📌 Modal para autenticación de usuarios
-│   │   ├── **...**              # 📌 Otros componentes UI
-│   │
-│   ├── **pages/**              # 📄 Páginas principales de la aplicación
-│   │   ├── **Home.jsx**         # 🏠 Página de inicio
-│   │   ├── **Login.jsx**        # 🔐 Pantalla de inicio de sesión
-│   │   ├── **Register.jsx**     # 📝 Pantalla de registro de usuarios
-│   │   ├── **Resultados.jsx**   # 📊 Página con los resultados de votaciones
-│   │   ├── **...**              # 📄 Otras páginas
-│   │
-│   ├── **hooks/**               # ⚙️ Hooks personalizados
-│   │   ├── **useAuth.js**       # 🔑 Manejo de autenticación con Keycloak
-│   │   ├── **useFetch.js**      # 🔄 Hook reutilizable para llamadas a APIs
-│   │
-│   ├── **services/**            # 🔗 Gestión de llamadas a la API
-│   │   ├── **api.js**           # 🌍 Configuración de endpoints
-│   │   ├── **authService.js**   # 🔑 Funciones para autenticación y usuarios
-│   │   ├── **voteService.js**   # 🗳️ Lógica de votaciones
-│   │
-│   ├── **styles/**            # 🎨 Estilos globales y themes
-│   │   ├── **variables.css**    # 🌈 Definición de colores y estilos generales
-│   │   ├── **global.css**       # ✨ Estilos aplicados a toda la app
-│   │
-│   ├── **App.jsx**              # 🏠 Definición de rutas y estructura principal
-│   ├── **main.jsx**             # 🚀 Punto de entrada de la aplicación
-│
-├── **public/**                  # 📂 Archivos estáticos
-│   ├── **index.html**           # 📄 Página base HTML de React
-│   ├── **logo.png**             # 🖼️ Logo de la aplicación
-│
-├── **package.json**             # 📦 Dependencias y scripts
-├── **vite.config.js**           # ⚙️ Configuración de Vite
+| 📂 Carpeta / Archivo       | 📄 Descripción                                      |
+|---------------------------|--------------------------------------------------|
+| **frontend/**             | 📂 Carpeta raíz del frontend                      |
+| ├── **src/**              | 📂 Código fuente principal                        |
+| │   ├── **components/**   | 📦 Componentes reutilizables                      |
+| │   │   ├── `Header.jsx`  | 📌 Navbar principal de la aplicación              |
+| │   │   ├── `Footer.jsx`  | 📌 Pie de página común en todas las páginas       |
+| │   │   ├── `ParticipantCard.jsx` | 📌 Tarjeta para mostrar participantes |
+| │   │   ├── `LoginPopup.jsx` | 📌 Modal para autenticación de usuarios      |
+| │   ├── **pages/**        | 📄 Páginas principales de la aplicación           |
+| │   │   ├── `Home.jsx`    | 🏠 Página de inicio                              |
+| │   │   ├── `Login.jsx`   | 🔐 Pantalla de inicio de sesión                   |
+| │   │   ├── `Register.jsx` | 📝 Pantalla de registro de usuarios            |
+| │   │   ├── `Resultados.jsx` | 📊 Página con los resultados de votaciones |
+| │   ├── **hooks/**        | ⚙️ Hooks personalizados                           |
+| │   │   ├── `useAuth.js`  | 🔑 Manejo de autenticación con Keycloak          |
+| │   │   ├── `useFetch.js` | 🔄 Hook reutilizable para llamadas a APIs        |
+| │   ├── **services/**     | 🔗 Gestión de llamadas a la API                  |
+| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   ├── **styles/**       | 🎨 Estilos globales y themes                      |
+| │   │   ├── `variables.css` | 🌈 Definición de colores y estilos generales |
+| │   │   ├── `global.css`  | ✨ Estilos aplicados a toda la app               |
+| │   ├── `App.jsx`         | 🏠 Definición de rutas y estructura principal     |
+| │   ├── `main.jsx`        | 🚀 Punto de entrada de la aplicación              |
+| ├── **public/**           | 📂 Archivos estáticos                             |
+| │   ├── `index.html`      | 📄 Página base HTML de React                      |
+| │   ├── `logo.png`        | 🖼️ Logo de la aplicación                        |
+| ├── `package.json`        | 📦 Dependencias y scripts                         |
+| ├── `vite.config.js`      | ⚙️ Configuración de Vite                         |
+
 
 ## components/
 ###Contiene componentes reutilizables, lo que permite que el código sea más modular y fácil de mantener.
