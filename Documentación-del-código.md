@@ -6,7 +6,7 @@ Esta sección contiene el código del backend de la plataforma de votación de O
 ## Carpetas y archivos del backend:
 | 📂 Carpeta / Archivo       | 📄 Descripción                                      |
 |---------------------------|--------------------------------------------------|
-| **[backend/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend)**  | 📂 Carpeta raíz del backend |
+| **[backend/ot_backend](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend)**  | 📂 Carpeta raíz del backend |
 | ├── **[src/main/java](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java)** | 📂 Código fuente principal |
 | │   ├── **[config/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/config)** | 📦 Componentes reutilizables |
 | │   │   ├── [`LocaleConfig.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/config/LocaleConfig.java) | 📌 Navbar principal de la aplicación |
