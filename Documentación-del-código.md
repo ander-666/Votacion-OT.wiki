@@ -2,6 +2,47 @@
 En esta sección, se detalla la estructura del proyecto y el propósito de cada carpeta y archivo.
 
 ## Carpetas y archivos del backend:
+| 📂 Carpeta / Archivo       | 📄 Descripción                                      |
+|---------------------------|--------------------------------------------------|
+| **backend/**             | 📂 Carpeta raíz del backend                        |
+| ├── **src/**              | 📂 Código fuente principal                        |
+| │   ├── **config/**   | 📦 Componentes reutilizables                      |
+| │   │   ├── `Header.jsx`  | 📌 Navbar principal de la aplicación              |
+| │   │   ├── `Footer.jsx`  | 📌 Pie de página común en todas las páginas       |
+| │   │   ├── `ParticipantCard.jsx` | 📌 Tarjeta para mostrar participantes |
+| │   │   ├── `LoginPopup.jsx` | 📌 Modal para autenticación de usuarios      |
+| │   ├── **controller/**        | 📄 Páginas principales de la aplicación           |
+| │   │   ├── `Home.jsx`    | 🏠 Página de inicio                              |
+| │   │   ├── `Login.jsx`   | 🔐 Pantalla de inicio de sesión                   |
+| │   │   ├── `Register.jsx` | 📝 Pantalla de registro de usuarios            |
+| │   │   ├── `Resultados.jsx` | 📊 Página con los resultados de votaciones |
+| │   ├── **domain/**        | ⚙️ Hooks personalizados                           |
+| │   │   ├── `useAuth.js`  | 🔑 Manejo de autenticación con Keycloak          |
+| │   │   ├── `useFetch.js` | 🔄 Hook reutilizable para llamadas a APIs        |
+| │   ├── **dto/**     | 🔗 Gestión de llamadas a la API                  |
+| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   ├── **repository/**       | 🎨 Estilos globales y themes                      |
+| │   │   ├── `variables.css` | 🌈 Definición de colores y estilos generales |
+| │   │   ├── `global.css`  | ✨ Estilos aplicados a toda la app               |
+| │   ├── **security/**     | 🔗 Gestión de llamadas a la API                  |
+| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   ├── **service/**     | 🔗 Gestión de llamadas a la API                  |
+| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   ├── **utils/**     | 🔗 Gestión de llamadas a la API                  |
+| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| ├── **public/**           | 📂 Archivos estáticos                             |
+| │   ├── `index.html`      | 📄 Página base HTML de React                      |
+| │   ├── `logo.png`        | 🖼️ Logo de la aplicación                        |
+| ├── `OtBackendApplication.java`        | 📦 Dependencias y scripts                         |
+
 ### controller/:
 
 Los controladores son responsables de manejar las solicitudes HTTP entrantes y retornar las respuestas adecuadas.
