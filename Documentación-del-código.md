@@ -36,17 +36,18 @@ En esta sección, se detalla la estructura del proyecto y el propósito de cada 
 | │   ├── **utils/**     | 🔗 Gestión de llamadas a la API                  |
 | │   │   ├── `JwtTokenProvider.java`      | 🌍 Configuración de endpoints                    |
 | ├── **src/main/resources**           | 📂 Archivos estáticos                             |
-| │   │   ├── **db/**      | 🌍 Configuración de endpoints                    |
-| |   |   |   ├── **database_scripts/**      | 🌍 Configuración de endpoints     |
-| |   |   |   |    ├── `initialize_database.sql`                  |
-| |   |   |   ├── **migration/**      | 🌍 Configuración de endpoints     |                   
-| |   |   |   |    ├── `V1__Initial.sql`                  |
-| |   |   |   |    ├── `V2__Data_insertion.sql`                  |
-| │   |   ├── `application-local.properties`      | 📄 Página base HTML de React     |
-| │   |   ├── `application-prod.properties`      | 📄 Página base HTML de React     |
-| │   |   ├── `application-stg.properties`      | 📄 Página base HTML de React     |
-| │   |   ├── `application.properties`      | 📄 Página base HTML de React     |
-| ├── `OtBackendApplication.java`        | 📦 Dependencias y scripts                         |
+| │   │   ├── **db/**                     | 📂 Carpeta que contiene archivos relacionados con la base de datos. |
+| │   │   │   ├── **database_scripts/**   | 📂 Scripts SQL utilizados para la inicialización de la base de datos. |
+| │   │   │   │   ├── `initialize_database.sql` | 📜 Script que crea las tablas y relaciones necesarias. |
+| │   │   │   ├── **migration/**          | 📂 Migraciones para la evolución de la base de datos con Flyway. |
+| │   │   │   │   ├── `V1__Initial.sql`   | 📜 Migración inicial que crea las estructuras básicas de datos. |
+| │   │   │   │   ├── `V2__Data_insertion.sql` | 📜 Migración que inserta datos iniciales en la base de datos. |
+| │   │   ├── `application-local.properties` | ⚙️ Configuración para el entorno de desarrollo local. |
+| │   │   ├── `application-prod.properties`  | ⚙️ Configuración para el entorno de producción. |
+| │   │   ├── `application-stg.properties`   | ⚙️ Configuración para el entorno de staging. |
+| │   │   ├── `application.properties`       | ⚙️ Configuración general y común de la aplicación. |
+| ├── `OtBackendApplication.java`            | 🚀 Clase principal que inicia la aplicación Spring Boot. |
+
 
 ## config/
 
