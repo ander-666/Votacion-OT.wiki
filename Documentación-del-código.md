@@ -144,33 +144,49 @@ Esta sección contiene el código del frontend de la plataforma de votación de 
 |---------------------------|--------------------------------------------------|
 | **[frontend/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones)**             | 📂 Carpeta raíz del frontend                      |
 | ├── **[src/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src)**              | 📂 Código fuente principal                        |
+| │   ├── **[assets/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/assets)**   | 📂 Archivos estáticos y recursos                  |
+| │   │   ├── [`react.svg`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/assets/react.svg) | 🖼️ Imagen SVG de React |
 | │   ├── **[components/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/components)**   | 📦 Componentes reutilizables                      |
-| │   │   ├── [`Header.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/Header.jsx)  | 📌 Navbar principal de la aplicación              |
-| │   │   ├── [`Footer.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/Footer.jsx)  | 📌 Pie de página común en todas las páginas       |
-| │   │   ├── [`ParticipantCard.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/ParticipantCard.jsx) | 📌 Tarjeta para mostrar participantes |
-| │   │   ├── [`LoginPopup.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/LoginPopup.jsx) | 📌 Modal para autenticación de usuarios      |
+| │   │   ├── [`BackgroundParticles.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/BackgroundParticles.jsx)  | 🎨 Fondo con partículas animadas |
+| │   │   ├── [`Button.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/Button.jsx)  | 🔘 Botón genérico reutilizable |
+| │   │   ├── [`CTAButton.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/CTAButton.jsx) | 💡 Botón de llamada a la acción |
+| │   │   ├── [`EventCalendar.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/EventCalendar.jsx) | 📅 Componente para el calendario de eventos |
+| │   │   ├── [`Forum.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/Forum.jsx) | 📢 Componente para el foro de discusión |
+| │   │   ├── [`HeroSection.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/HeroSection.jsx) | 🌟 Sección hero de la página principal |
+| │   │   ├── [`LoginPopup.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/LoginPopup.jsx) | 📌 Modal para autenticación de usuarios |
+| │   │   ├── [`OTPlaylist.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/OTPlaylist.jsx) | 🎶 Componente de la lista de reproducción |
+| │   │   ├── [`Participant.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/Participant.jsx) | 👤 Componente para mostrar un participante |
+| │   │   ├── [`ParticipantCard.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/ParticipantCard.jsx) | 🧾 Tarjeta con información del participante |
+| │   │   ├── [`ParticipantCarousel.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/ParticipantCarousel.jsx) | 🎡 Carrusel de participantes |
+| │   │   ├── [`ParticipantModal.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/ParticipantModal.jsx) | 📝 Modal para detalles del participante |
+| │   │   ├── [`ParticipantsGrid.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/ParticipantsGrid.jsx) | 🗂️ Grid de participantes |
+| │   │   ├── [`RankingList.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/RankingList.jsx) | 🏆 Lista de ranking de participantes |
+| │   │   ├── [`Sidebar.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/Sidebar.jsx) | 🗂️ Barra lateral de navegación |
+| │   │   ├── [`TeamCard.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/TeamCard.jsx) | 👥 Tarjeta para mostrar un equipo |
+| │   │   ├── [`TeamSection.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/TeamSection.jsx) | 🧑‍🤝‍🧑 Sección para mostrar equipo |
+| │   │   ├── [`VoteBackButton.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/VoteBackButton.jsx) | 🔙 Botón para regresar a la votación |
+| │   │   ├── [`VoteResultsChart.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/VoteResultsChart.jsx) | 📊 Gráfico de resultados de votación |
+| │   │   ├── [`VoteSummary.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/components/VoteSummary.jsx) | 📝 Resumen de votaciones |
+| │   ├── **[context/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/context)**    | 🔄 Gestión de estado global de la aplicación |
+| │   │   ├── [`ParticipantProvider.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/context/ParticipantProvider.jsx) | 🧑‍🤝‍🧑 Proveedor de participantes |
+| │   │   ├── [`SessionProvider.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/context/SessionProvider.jsx) | 🖥️ Proveedor de sesión de usuario |
+| │   │   ├── [`participantContext.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/context/participantContext.js) | 🧑‍🤝‍🧑 Contexto de participantes |
+| │   │   ├── [`sessionContext.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/context/sessionContext.js) | 🔒 Contexto de sesión |
+| │   ├── **[hooks/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/hooks)**        | ⚙️ Hooks personalizados                           |
+| │   │   ├── [`useParticipant.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/hooks/useParticipant.js)  | 🧑‍🤝‍🧑 Hook para gestionar participantes |
+| │   │   ├── [`useSession.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/hooks/useSession.js) | 🔐 Hook para gestionar sesión de usuario |
 | │   ├── **[pages/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/pages)**        | 📄 Páginas principales de la aplicación           |
+| │   │   ├── [`Calendario.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Calendario.jsx)    | 📅 Página del calendario de eventos |
+| │   │   ├── [`Foro.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Foro.jsx) | 🗣️ Página de foro |
 | │   │   ├── [`Home.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Home.jsx)    | 🏠 Página de inicio                              |
+| │   │   ├── [`Inicio.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Inicio.jsx) | 🏠 Página principal de la aplicación |
 | │   │   ├── [`Login.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Login.jsx)   | 🔐 Pantalla de inicio de sesión                   |
+| │   │   ├── [`Playlist.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Playlist.jsx) | 🎶 Página con la lista de reproducción |
+| │   │   ├── [`Ranking.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Ranking.jsx) | 🏆 Página de ranking de participantes |
 | │   │   ├── [`Register.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Register.jsx) | 📝 Pantalla de registro de usuarios            |
 | │   │   ├── [`Resultados.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/Resultados.jsx) | 📊 Página con los resultados de votaciones |
-| │   ├── **[hooks/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/hooks)**        | ⚙️ Hooks personalizados                           |
-| │   │   ├── [`useAuth.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/hooks/useAuth.js)  | 🔑 Manejo de autenticación con Keycloak          |
-| │   │   ├── [`useFetch.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/hooks/useFetch.js) | 🔄 Hook reutilizable para llamadas a APIs        |
-| │   ├── **[services/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/services)**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── [`api.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/services/api.js)      | 🌍 Configuración de endpoints                    |
-| │   │   ├── [`authService.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/services/authService.js) | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── [`voteService.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/services/voteService.js) | 🗳️ Lógica de votaciones                     |
-| │   ├── **[styles/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/src/styles)**       | 🎨 Estilos globales y themes                      |
-| │   │   ├── [`variables.css`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/styles/variables.css) | 🌈 Definición de colores y estilos generales |
-| │   │   ├── [`global.css`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/styles/global.css)  | ✨ Estilos aplicados a toda la app               |
-| │   ├── [`App.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/App.jsx)         | 🏠 Definición de rutas y estructura principal     |
-| │   ├── [`main.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/main.jsx)        | 🚀 Punto de entrada de la aplicación              |
-| ├── **[public/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/public)**           | 📂 Archivos estáticos                             |
-| │   ├── [`index.html`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/public/index.html)      | 📄 Página base HTML de React                      |
-| │   ├── [`logo.png`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/public/logo.png)        | 🖼️ Logo de la aplicación                        |
-| ├── [`package.json`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/package.json)        | 📦 Dependencias y scripts                         |
-| ├── [`vite.config.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/vite.config.js)      | ⚙️ Configuración de Vite                         |
+| │   │   ├── [`SobreNosotros.jsx`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/pages/SobreNosotros.jsx) | ℹ️ Página de información sobre nosotros | | │ ├── [App.jsx](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/App.jsx) | 🏠 Definición de rutas y estructura principal | | │ ├── [config.json](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/config.json) | ⚙️ Configuración de la aplicación | | │ ├── [fetchData.js](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/fetchData.js) | 🔄 Lógica para hacer fetch de datos | | │ ├── [index.css](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/index.css) | ✨ Estilos globales | | │ ├── [main.jsx](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/main.jsx) | 🚀 Punto de entrada de la aplicación | | ├── [public/](https://github.com/ander-666/Votacion-OT/tree/dev/Frontend/ot-votaciones/public) | 📂 Archivos estáticos | | │ ├── [index.html](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/public/index.html) | 📄 Página base HTML de React | | │ ├── [logo.png](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/public/logo.png) | 🖼️ Logo de la aplicación | | ├── [package.json](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/package.json) | 📦 Dependencias y scripts | | ├── [vite.config.js](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/vite.config.js) | ⚙️ Configuración de Vite |
+
 
 
 ## components/
