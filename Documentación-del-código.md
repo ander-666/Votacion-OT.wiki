@@ -1,7 +1,7 @@
 **En esta sección, se detalla la estructura del proyecto y el propósito de cada carpeta y archivo.**
 
 # Backend
-Esta sección contiene el código del backend de la plataforma de votación de OT.
+Esta sección contiene el código del backend de la plataforma de votación de OT. Está creado con Java Spring Boot y tiene el siguiente contenido.
 
 ## Carpetas y archivos del backend:
 | 📂 Carpeta / Archivo       | 📄 Descripción                                      |
