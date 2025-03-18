@@ -5,76 +5,125 @@ En esta sección, se detalla la estructura del proyecto y el propósito de cada 
 | 📂 Carpeta / Archivo       | 📄 Descripción                                      |
 |---------------------------|--------------------------------------------------|
 | **backend/**             | 📂 Carpeta raíz del backend                        |
-| ├── **src/**              | 📂 Código fuente principal                        |
+| ├── **src/main/java**              | 📂 Código fuente principal                        |
 | │   ├── **config/**   | 📦 Componentes reutilizables                      |
-| │   │   ├── `Header.jsx`  | 📌 Navbar principal de la aplicación              |
-| │   │   ├── `Footer.jsx`  | 📌 Pie de página común en todas las páginas       |
-| │   │   ├── `ParticipantCard.jsx` | 📌 Tarjeta para mostrar participantes |
-| │   │   ├── `LoginPopup.jsx` | 📌 Modal para autenticación de usuarios      |
+| │   │   ├── `LocaleConfig.java`  | 📌 Navbar principal de la aplicación              |
+| │   │   ├── `WebConfig.java`  | 📌 Pie de página común en todas las páginas       |
 | │   ├── **controller/**        | 📄 Páginas principales de la aplicación           |
-| │   │   ├── `Home.jsx`    | 🏠 Página de inicio                              |
-| │   │   ├── `Login.jsx`   | 🔐 Pantalla de inicio de sesión                   |
-| │   │   ├── `Register.jsx` | 📝 Pantalla de registro de usuarios            |
-| │   │   ├── `Resultados.jsx` | 📊 Página con los resultados de votaciones |
+| │   │   ├── `AuthController.java`    | 🏠 Página de inicio                              |
+| │   │   ├── `ParticipantController.java`   | 🔐 Pantalla de inicio de sesión                   
+| │   │   ├── `UserController.java` | 📝 Pantalla de registro de usuarios            |
+| │   │   ├── `VoteController.java` | 📊 Página con los resultados de votaciones |
 | │   ├── **domain/**        | ⚙️ Hooks personalizados                           |
-| │   │   ├── `useAuth.js`  | 🔑 Manejo de autenticación con Keycloak          |
-| │   │   ├── `useFetch.js` | 🔄 Hook reutilizable para llamadas a APIs        |
+| │   │   ├── `Gala.java`  | 🔑 Manejo de autenticación con Keycloak          |
+| │   │   ├── `Participant.java` | 🔄 Hook reutilizable para llamadas a APIs        |
+| │   │   ├── `UserController.java` | 🔄 Hook reutilizable para llamadas a APIs        |
+| │   │   ├── `VoteId.java` | 🔄 Hook reutilizable para llamadas a APIs        |
 | │   ├── **dto/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
-| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   │   ├── `LoginDto.java`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `RegisterDto.java` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `ResultadoVotacionDto.java` | 🗳️ Lógica de votaciones                     |
 | │   ├── **repository/**       | 🎨 Estilos globales y themes                      |
-| │   │   ├── `variables.css` | 🌈 Definición de colores y estilos generales |
-| │   │   ├── `global.css`  | ✨ Estilos aplicados a toda la app               |
+| │   │   ├── `GalaRepository.java` | 🌈 Definición de colores y estilos generales |
+| │   │   ├── `ParticipantRepository.java`  | ✨ Estilos aplicados a toda la app               |
+| │   │   ├── `VoteRepository.java`  | ✨ Estilos aplicados a toda la app               |
 | │   ├── **security/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
-| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   │   ├── `SpringSecurityConfig.java`      | 🌍 Configuración de endpoints         |
 | │   ├── **service/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
-| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
+| │   │   ├── `AuthServicelmpl.java`      | 🌍 Configuración de endpoints                    |
+| │   │   ├── `ParticipantService.java` | 🔑 Funciones para autenticación y usuarios  |
+| │   │   ├── `VoteService.java` | 🗳️ Lógica de votaciones                     |
 | │   ├── **utils/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `api.js`      | 🌍 Configuración de endpoints                    |
-| │   │   ├── `authService.js` | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── `voteService.js` | 🗳️ Lógica de votaciones                     |
-| ├── **public/**           | 📂 Archivos estáticos                             |
-| │   ├── `index.html`      | 📄 Página base HTML de React                      |
-| │   ├── `logo.png`        | 🖼️ Logo de la aplicación                        |
+| │   │   ├── `JwtTokenProvider.java`      | 🌍 Configuración de endpoints                    |
+| ├── **src/main/resources**           | 📂 Archivos estáticos                             |
+| │   │   ├── **db/**      | 🌍 Configuración de endpoints                    |
+| |   |   |   ├── **database_scripts/**      | 🌍 Configuración de endpoints     |
+| |   |   |   |    ├── `initialize_database.sql`                  |
+| |   |   |   ├── **migration/**      | 🌍 Configuración de endpoints     |                   
+| |   |   |   |    ├── `V1__Initial.sql`                  |
+| |   |   |   |    ├── `V2__Data_insertion.sql`                  |
+| │   |   ├── `application-local.properties`      | 📄 Página base HTML de React     |
+| │   |   ├── `application-prod.properties`      | 📄 Página base HTML de React     |
+| │   |   ├── `application-stg.properties`      | 📄 Página base HTML de React     |
+| │   |   ├── `application.properties`      | 📄 Página base HTML de React     |
 | ├── `OtBackendApplication.java`        | 📦 Dependencias y scripts                         |
 
-### controller/:
+## config/
 
-Los controladores son responsables de manejar las solicitudes HTTP entrantes y retornar las respuestas adecuadas.
-Cada controlador es una capa que recibe peticiones REST y delega la lógica de negocio a los servicios.
+### Configuración de la aplicación y componentes reutilizables.
 
-### domain/:
+| Componente          | Descripción                                                                                |
+| ------------------- | ------------------------------------------------------------------------------------------ |
+| `LocaleConfig.java` | 🌐 Configura la localización y manejo de idiomas.                                          |
+| `WebConfig.java`    | 🔧 Configuración general de la aplicación, incluyendo CORS y manejo de recursos estáticos. |
 
-Contiene las clases de dominio que representan las entidades del sistema, las cuales mapean las tablas en la base de datos. Cada entidad puede tener una clave primaria compuesta, y está relacionada con otras entidades mediante anotaciones JPA.
+## controller/
 
-### dto/ (Data Transfer Object):
+### Controladores que manejan solicitudes HTTP y retornan respuestas.
 
-Contiene los objetos de transferencia de datos. Estos objetos se utilizan para pasar los datos entre las capas del sistema, especialmente entre el backend y el frontend, para evitar exponer la estructura interna de las entidades.
+| Componente                   | Descripción                                            |
+| ---------------------------- | ------------------------------------------------------ |
+| `AuthController.java`        | 🔐 Maneja la autenticación y autorización de usuarios. |
+| `ParticipantController.java` | 👥 Controla la gestión de participantes.               |
+| `UserController.java`        | 👤 Gestiona la administración de usuarios.             |
+| `VoteController.java`        | 📊 Controla las votaciones y su procesamiento.         |
 
-### repository/:
+## domain/
 
-La capa de repositorio contiene interfaces que extienden JpaRepository y definen los métodos para interactuar con la base de datos. Son responsables de realizar las operaciones CRUD y otras consultas personalizadas.
+### Define las entidades y modelos de la aplicación.
 
-### security/:
+| Componente         | Descripción                                                          |
+| ------------------ | -------------------------------------------------------------------- |
+| `Gala.java`        | 🎉 Representa la entidad Gala en la base de datos.                   |
+| `Participant.java` | 👥 Define la entidad de Participante.                                |
+| `User.java`        | 👤 Define la entidad de Usuario.                                     |
+| `VoteId.java`      | 🆔 Clase auxiliar para la clave compuesta en la entidad de Votación. |
 
-Esta carpeta maneja toda la configuración relacionada con la seguridad de la aplicación.
+## dto/
 
-### service/:
+### Define los objetos de transferencia de datos (DTO).
 
-La capa de servicio contiene la lógica de negocio de la aplicación. Los servicios se encargan de procesar los datos y coordinar las interacciones entre los controladores y los repositorios.
+| Componente                  | Descripción                                          |
+| --------------------------- | ---------------------------------------------------- |
+| `LoginDto.java`             | 📧 DTO para manejar solicitudes de inicio de sesión. |
+| `RegisterDto.java`          | 📝 DTO para registrar nuevos usuarios.               |
+| `ResultadoVotacionDto.java` | 📊 DTO para devolver resultados de votaciones.       |
 
-### config/:
+## repository/
 
-Esta carpeta contiene configuraciones adicionales para la aplicación web.
+### Interfaces para la interacción con la base de datos mediante JPA/Hibernate.
 
-### utils/:
+| Componente                   | Descripción                                              |
+| ---------------------------- | -------------------------------------------------------- |
+| `GalaRepository.java`        | 🎉 Acceso a la entidad Gala en la base de datos.         |
+| `ParticipantRepository.java` | 👥 Acceso a la entidad Participante en la base de datos. |
+| `VoteRepository.java`        | 🗳️ Acceso a la entidad Votación en la base de datos.    |
 
-Contiene la clase que proporciona los métodos necesarios para generar, validar y extraer información de los JWT utilizados para la autenticación en el sistema
+## security/
+
+### Configuración de seguridad de la aplicación.
+
+| Componente                  | Descripción                                             |
+| --------------------------- | ------------------------------------------------------- |
+| `SpringSecurityConfig.java` | 🔑 Configuración de seguridad mediante Spring Security. |
+
+## service/
+
+### Servicios que contienen la lógica de negocio de la aplicación.
+
+| Componente                | Descripción                                        |
+| ------------------------- | -------------------------------------------------- |
+| `AuthServicelmpl.java`    | 🔐 Implementación de autenticación y autorización. |
+| `ParticipantService.java` | 👥 Servicio para la gestión de participantes.      |
+| `VoteService.java`        | 📊 Servicio que gestiona la lógica de votaciones.  |
+
+## utils/
+
+### Utilidades y herramientas auxiliares.
+
+| Componente              | Descripción                               |
+| ----------------------- | ----------------------------------------- |
+| `JwtTokenProvider.java` | 🔑 Generación y validación de tokens JWT. |
 
 ### resources/db/:
 
@@ -166,3 +215,5 @@ Este repositorio contiene el código del frontend de la plataforma de votación 
 |----------------------|-------------------------------------------------|
 | `variables.css`        | Definición de colores y estilos globales.          |
 | `global.css`        | Estilos aplicados a toda la app.         |
+
+
