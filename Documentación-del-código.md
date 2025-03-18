@@ -6,38 +6,38 @@ Esta sección contiene el código del backend de la plataforma de votación de O
 ## Carpetas y archivos del backend:
 | 📂 Carpeta / Archivo       | 📄 Descripción                                      |
 |---------------------------|--------------------------------------------------|
-| **backend/**             | 📂 Carpeta raíz del backend                        |
-| ├── **src/main/java**              | 📂 Código fuente principal                        |
-| │   ├── **config/**   | 📦 Componentes reutilizables                      |
-| │   │   ├── `LocaleConfig.java`  | 📌 Navbar principal de la aplicación              |
-| │   │   ├── `WebConfig.java`  | 📌 Pie de página común en todas las páginas       |
-| │   ├── **controller/**        | 📄 Páginas principales de la aplicación           |
-| │   │   ├── `AuthController.java`    | 🏠 Página de inicio                              |
-| │   │   ├── `ParticipantController.java`   | 🔐 Pantalla de inicio de sesión                   
-| │   │   ├── `UserController.java` | 📝 Pantalla de registro de usuarios            |
-| │   │   ├── `VoteController.java` | 📊 Página con los resultados de votaciones |
-| │   ├── **domain/**        | ⚙️ Hooks personalizados                           |
-| │   │   ├── `Gala.java`  | 🔑 Manejo de autenticación con Keycloak          |
-| │   │   ├── `Participant.java` | 🔄 Hook reutilizable para llamadas a APIs        |
-| │   │   ├── `UserController.java` | 🔄 Hook reutilizable para llamadas a APIs        |
-| │   │   ├── `VoteId.java` | 🔄 Hook reutilizable para llamadas a APIs        |
-| │   ├── **dto/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `LoginDto.java`      | 🌍 Configuración de endpoints                    |
-| │   │   ├── `RegisterDto.java` | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── `ResultadoVotacionDto.java` | 🗳️ Lógica de votaciones                     |
-| │   ├── **repository/**       | 🎨 Estilos globales y themes                      |
-| │   │   ├── `GalaRepository.java` | 🌈 Definición de colores y estilos generales |
-| │   │   ├── `ParticipantRepository.java`  | ✨ Estilos aplicados a toda la app               |
-| │   │   ├── `VoteRepository.java`  | ✨ Estilos aplicados a toda la app               |
-| │   ├── **security/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `SpringSecurityConfig.java`      | 🌍 Configuración de endpoints         |
-| │   ├── **service/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `AuthServicelmpl.java`      | 🌍 Configuración de endpoints                    |
-| │   │   ├── `ParticipantService.java` | 🔑 Funciones para autenticación y usuarios  |
-| │   │   ├── `VoteService.java` | 🗳️ Lógica de votaciones                     |
-| │   ├── **utils/**     | 🔗 Gestión de llamadas a la API                  |
-| │   │   ├── `JwtTokenProvider.java`      | 🌍 Configuración de endpoints                    |
-| ├── **src/main/resources**           | 📂 Archivos estáticos                             |
+| **[backend/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend)**  | 📂 Carpeta raíz del backend |
+| ├── **[src/main/java](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java)** | 📂 Código fuente principal |
+| │   ├── **[config/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/config)** | 📦 Componentes reutilizables |
+| │   │   ├── [`LocaleConfig.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/config/LocaleConfig.java) | 📌 Navbar principal de la aplicación |
+| │   │   ├── [`WebConfig.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/config/WebConfig.java) | 📌 Pie de página común en todas las páginas |
+| │   ├── **[controller/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/controller)** | 📄 Páginas principales de la aplicación |
+| │   │   ├── [`AuthController.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/controller/AuthController.java) | 🏠 Página de inicio |
+| │   │   ├── [`ParticipantController.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/controller/ParticipantController.java) | 🔐 Pantalla de inicio de sesión |
+| │   │   ├── [`UserController.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/controller/UserController.java) | 📝 Pantalla de registro de usuarios |
+| │   │   ├── [`VoteController.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/controller/VoteController.java) | 📊 Página con los resultados de votaciones |
+| │   ├── **[domain/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/domain)** | ⚙️ Hooks personalizados |
+| │   │   ├── [`Gala.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/domain/Gala.java) | 🔑 Manejo de autenticación con Keycloak |
+| │   │   ├── [`Participant.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/domain/Participant.java) | 🔄 Hook reutilizable para llamadas a APIs |
+| │   │   ├── [`User.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/domain/User.java) | 🔄 Hook reutilizable para llamadas a APIs |
+| │   │   ├── [`VoteId.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/domain/VoteId.java) | 🔄 Hook reutilizable para llamadas a APIs |
+| │   ├── **[dto/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/dto)** | 🔗 Gestión de llamadas a la API |
+| │   │   ├── [`LoginDto.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/dto/LoginDto.java) | 🌍 Configuración de endpoints |
+| │   │   ├── [`RegisterDto.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/dto/RegisterDto.java) | 🔑 Funciones para autenticación y usuarios |
+| │   │   ├── [`ResultadoVotacionDto.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/dto/ResultadoVotacionDto.java) | 🗳️ Lógica de votaciones |
+| │   ├── **[repository/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/repository)** | 🎨 Estilos globales y themes |
+| │   │   ├── [`GalaRepository.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/repository/GalaRepository.java) | 🌈 Definición de colores y estilos generales |
+| │   │   ├── [`ParticipantRepository.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/repository/ParticipantRepository.java) | ✨ Estilos aplicados a toda la app |
+| │   │   ├── [`VoteRepository.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/repository/VoteRepository.java) | ✨ Estilos aplicados a toda la app |
+| │   ├── **[security/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/security)** | 🔗 Gestión de llamadas a la API |
+| │   │   ├── [`SpringSecurityConfig.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/security/SpringSecurityConfig.java) | 🌍 Configuración de endpoints |
+| │   ├── **[service/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/service)** | 🔗 Gestión de llamadas a la API |
+| │   │   ├── [`AuthServicelmpl.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/service/AuthServicelmpl.java) | 🌍 Configuración de endpoints |
+| │   │   ├── [`ParticipantService.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/service/ParticipantService.java) | 🔑 Funciones para autenticación y usuarios |
+| │   │   ├── [`VoteService.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/service/VoteService.java) | 🗳️ Lógica de votaciones |
+| │   ├── **[utils/](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/utils)** | 🔗 Gestión de llamadas a la API |
+| │   │   ├── [`JwtTokenProvider.java`](https://github.com/ander-666/Votacion-OT/blob/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/utils/JwtTokenProvider.java) | 🌍 Configuración de endpoints |
+| ├── **[src/main/resources](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources)** | 📂 Archivos estáticos |
 | │   │   ├── [**db/**](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db)  | 📂 Carpeta que contiene archivos relacionados con la base de datos. |
 | │   │   │   ├── [**database_scripts/**](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/database_scripts) | 📂 Scripts SQL utilizados para la inicialización de la base de datos. |
 | │   │   │   │   ├── [`initialize_database.sql`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/database_scripts/initialize_database.sql) | 📜 Script que crea las tablas y relaciones necesarias. |
