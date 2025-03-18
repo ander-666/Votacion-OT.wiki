@@ -38,17 +38,18 @@ Esta sección contiene el código del backend de la plataforma de votación de O
 | │   ├── **utils/**     | 🔗 Gestión de llamadas a la API                  |
 | │   │   ├── `JwtTokenProvider.java`      | 🌍 Configuración de endpoints                    |
 | ├── **src/main/resources**           | 📂 Archivos estáticos                             |
-| │   │   ├── **db/**                     | 📂 Carpeta que contiene archivos relacionados con la base de datos. |
-| │   │   │   ├── **database_scripts/**   | 📂 Scripts SQL utilizados para la inicialización de la base de datos. |
-| │   │   │   │   ├── `initialize_database.sql` | 📜 Script que crea las tablas y relaciones necesarias. |
-| │   │   │   ├── **migration/**          | 📂 Migraciones para la evolución de la base de datos con Flyway. |
-| │   │   │   │   ├── `V1__Initial.sql`   | 📜 Migración inicial que crea las estructuras básicas de datos. |
-| │   │   │   │   ├── `V2__Data_insertion.sql` | 📜 Migración que inserta datos iniciales en la base de datos. |
-| │   │   ├── `application-local.properties` | ⚙️ Configuración para el entorno de desarrollo local. |
-| │   │   ├── `application-prod.properties`  | ⚙️ Configuración para el entorno de producción. |
-| │   │   ├── `application-stg.properties`   | ⚙️ Configuración para el entorno de staging. |
-| │   │   ├── `application.properties`       | ⚙️ Configuración general y común de la aplicación. |
-| ├── `OtBackendApplication.java`            | 🚀 Clase principal que inicia la aplicación Spring Boot. |
+| │   │   ├── [**db/**](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db)  | 📂 Carpeta que contiene archivos relacionados con la base de datos. |
+| │   │   │   ├── [**database_scripts/**](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/database_scripts) | 📂 Scripts SQL utilizados para la inicialización de la base de datos. |
+| │   │   │   │   ├── [`initialize_database.sql`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/database_scripts/initialize_database.sql) | 📜 Script que crea las tablas y relaciones necesarias. |
+| │   │   │   ├── [**migration/**](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/migration)  | 📂 Migraciones para la evolución de la base de datos con Flyway. |
+| │   │   │   │   ├── [`V1__Initial.sql`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/migration/V1__Initial.sql) | 📜 Migración inicial que crea las estructuras básicas de datos. |
+| │   │   │   │   ├── [`V2__Data_insertion.sql`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/db/migration/V2__Data_insertion.sql) | 📜 Migración que inserta datos iniciales en la base de datos. |
+| │   │   ├── [`application-local.properties`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/application-local.properties) | ⚙️ Configuración para el entorno de desarrollo local. |
+| │   │   ├── [`application-prod.properties`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/application-prod.properties) | ⚙️ Configuración para el entorno de producción. |
+| │   │   ├── [`application-stg.properties`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/application-stg.properties) | ⚙️ Configuración para el entorno de staging. |
+| │   │   ├── [`application.properties`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/resources/application.properties) | ⚙️ Configuración general y común de la aplicación. |
+| ├── [`OtBackendApplication.java`](https://github.com/ander-666/Votacion-OT/tree/dev/Backend/ot_backend/src/main/java/com/ot/backend/ot_backend/OtBackendApplication.java) | 🚀 Clase principal que inicia la aplicación Spring Boot. |
+
 
 
 ## config/
