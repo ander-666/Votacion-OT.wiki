@@ -1,7 +1,7 @@
 **En esta sección, se detalla la estructura del proyecto y el propósito de cada carpeta y archivo.**
 
 # Backend
-Este repositorio contiene el código del backend de la plataforma de votación de OT.
+Esta sección contiene el código del backend de la plataforma de votación de OT.
 
 ## Carpetas y archivos del backend:
 | 📂 Carpeta / Archivo       | 📄 Descripción                                      |
@@ -135,7 +135,7 @@ Se pueden incluir scripts para crear tablas, insertar datos iniciales, realizar 
 
 
 # Frontend
-Este repositorio contiene el código del frontend de la plataforma de votación de OT. Está desarrollado con React, utiliza Vite para el bundling y Styled Components para los estilos. Se comunica con el backend a través de Kong API Gateway y gestiona la autenticación con Keycloak.
+Esta sección contiene el código del frontend de la plataforma de votación de OT. Está desarrollado con React, utiliza Vite para el bundling y Styled Components para los estilos. Se comunica con el backend a través de Kong API Gateway y gestiona la autenticación con Keycloak.
 
 ## Estructura del Proyecto
 
