@@ -239,14 +239,6 @@ Esta sección contiene el código del frontend de la plataforma de votación de 
 | [`useParticipant.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/hooks/useParticipant.js) | 🧑‍🤝‍🧑 Hook para gestionar participantes |
 | [`useSession.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/hooks/useSession.js) | 🔐 Hook para gestionar sesión de usuario |
 
-## services/
-### Contiene la lógica de interacción con la API para mantener un código más limpio.
-
-| Componente               | Descripción                                         |
-|--------------------------|-----------------------------------------------------|
-| [`api.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/services/api.js) | 🌍 Configuración de endpoints |
-| [`authService.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/services/authService.js) | 🔑 Funciones para autenticación (login, logout, obtener usuario) |
-| [`voteService.js`](https://github.com/ander-666/Votacion-OT/blob/dev/Frontend/ot-votaciones/src/services/voteService.js) | 🗳️ Funciones para enviar y obtener votaciones |
 
 ## styles/
 ### Contiene estilos globales de la aplicación.
