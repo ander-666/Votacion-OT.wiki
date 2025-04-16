@@ -56,7 +56,7 @@ Esta sección contiene el código del backend de la plataforma de votación de O
 # Frontend
 Esta sección contiene el código del frontend de la plataforma de votación de OT. Está desarrollado con React, utiliza Vite para el bundling y Styled Components para los estilos. Se comunica con el backend a través de Kong API Gateway y gestiona la autenticación con Keycloak.
 
-## Estructura del Proyecto
+## Carpetas y archivos del frontend:
 
 | 📂 Carpeta / Archivo       | 📄 Descripción                                      |
 |---------------------------|--------------------------------------------------|
