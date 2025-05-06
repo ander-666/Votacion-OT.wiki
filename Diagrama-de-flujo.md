@@ -1,40 +1,60 @@
-![](https://github.com/ander-666/Votacion-OT/blob/Modificacion_ADR-s/Untitled_Diagram.drawio.png)
+# 🔄 Flujo del sistema (Despliegue en AWS)
 
-# Flujo
-## Inicio de Sesión - Autenticación en Keycloak
-El Frontend (React) se comunica con Keycloak a través de la URL:
+El sistema se despliega automáticamente en AWS mediante Terraform y una pipeline CI/CD. A continuación se describe el nuevo flujo de funcionamiento.
 
-_http://keycloak:8180/?user=&passwd=_
+## 1. Inicio de sesión - Autenticación con Keycloak
 
-Keycloak se encarga de validar las credenciales del usuario y devolver un JWT Token y un ID Token para identificar al usuario en futuras solicitudes.
+- El usuario accede al **frontend público** a través del balanceador de carga externo (ALB).
+- El frontend redirige al usuario a **Keycloak** para autenticarse.
+- Keycloak, desplegado como un servicio en ECS, valida las credenciales y devuelve un **JWT Token** y un **ID Token**.
 
-## Acceso al Frontend (React)
-El usuario accede a la interfaz frontend en la URL:
-_http://localhost:8002/_
+## 2. Acceso al Frontend (React)
 
-Este frontend utiliza el JWT Token proporcionado por Keycloak para interactuar con otros servicios.
+- El frontend está desplegado como un servicio en ECS y expuesto al público mediante el **Application Load Balancer externo**.
+- Una vez autenticado, el frontend utiliza el JWT Token para realizar peticiones autenticadas.
 
-## Comunicación con Kong API Gateway
-Las solicitudes del frontend que requieren interacción con el backend se envían a Kong API Gateway mediante la URL:
+## 3. Enrutamiento a través de Kong (API Gateway)
 
-_http://kong:8000/api/_
+- Las peticiones que requieren backend se redirigen desde el frontend a **Kong**, que está desplegado como un servicio interno.
+- Kong se comunica a través del **Application Load Balancer interno**, accesible solo dentro de la VPC.
 
-El Kong Gateway valida el JWT Token antes de permitir el acceso a los servicios internos.
+## 4. Validación del JWT en Kong
 
-## Validación del Token JWT (Kong API Gateway)
-Kong se asegura de que el token JWT sea válido y emitido por el proveedor de identidades (Keycloak). Si el token no es válido, la solicitud es rechazada.
-Kong también maneja consultas relacionadas con su propia base de datos para la gestión de API Keys u otras configuraciones necesarias.
+- Kong valida que el JWT Token sea válido y emitido por Keycloak.
+- Si es válido, reenvía la solicitud al backend correspondiente.
+- También puede aplicar reglas adicionales como rate limiting, rutas, etc.
 
-## Acceso al Backend de Votación (Spring Boot)
-Las solicitudes que pasan la validación de Kong son redirigidas al backend Java Spring Boot para el sistema de votación a través de la URL:
+## 5. Acceso al Backend (Spring Boot)
 
-_http://votacion-backend:8080/_
+- El backend (Spring Boot) se ejecuta como una **task en ECS**.
+- Solo es accesible internamente a través del ALB interno y el Gateway Kong.
+- Gestiona la lógica de votaciones: registrar votos, consultar resultados, validar usuarios, etc.
 
-El backend se encarga de manejar la lógica del sistema de votación, como guardar votos, validar si un usuario ya votó u obtener resultados de las votaciones.
+## 6. Interacción con la Base de Datos (PostgreSQL)
 
-## Interacción con la Base de Datos (Postgres SQL)
-El backend se conecta a la base de datos Postgres SQL para almacenar y recuperar datos relacionados con participantes del concurso, votos emitidos por usuarios o consultas con resultados de la votación.
+- El backend accede a una instancia de **PostgreSQL en AWS** (por ejemplo, RDS).
+- Toda la persistencia se gestiona aquí: usuarios, votos, resultados, etc.
 
-## Devolución de la Respuesta al Frontend
-El backend responde con datos procesados que son devueltos al frontend a través de Kong API Gateway y finalmente se muestra la información al usuario.
+## 7. Devolución de la respuesta
 
+- El backend responde a Kong.
+- Kong reenvía la respuesta al frontend.
+- El frontend muestra los datos al usuario autenticado.
+
+---
+
+## 🧱 Infraestructura desplegada con Terraform
+
+La pipeline aplica automáticamente una infraestructura que incluye:
+
+- ✅ **2 Application Load Balancers (ALB)**:
+  - Uno **externo** para el frontend y acceso público
+  - Uno **interno** para comunicación entre servicios (Kong, backend, Keycloak)
+- ✅ **Cluster ECS (Fargate)** con servicios para:
+  - Frontend
+  - Backend
+  - Kong + kong-migrations
+  - Keycloak
+- ✅ **Task Definitions** específicas para cada servicio
+- ✅ **VPC personalizada** con subredes públicas y privadas
+- ✅ **Grupos de seguridad** configurados para restringir el acceso entre servicios
