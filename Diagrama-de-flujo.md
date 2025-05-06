@@ -1,6 +1,6 @@
 # 🔄 Flujo del sistema (Despliegue en AWS)
 
-El sistema se despliega automáticamente en AWS mediante Terraform y una pipeline CI/CD. A continuación se describe el nuevo flujo de funcionamiento.
+El sistema se despliega automáticamente en AWS mediante Terraform y una pipeline CI/CD. A continuación se describe el flujo de funcionamiento.
 
 ## 1. Inicio de sesión - Autenticación con Keycloak
 
@@ -22,7 +22,6 @@ El sistema se despliega automáticamente en AWS mediante Terraform y una pipelin
 
 - Kong valida que el JWT Token sea válido y emitido por Keycloak.
 - Si es válido, reenvía la solicitud al backend correspondiente.
-- También puede aplicar reglas adicionales como rate limiting, rutas, etc.
 
 ## 5. Acceso al Backend (Spring Boot)
 
@@ -32,7 +31,7 @@ El sistema se despliega automáticamente en AWS mediante Terraform y una pipelin
 
 ## 6. Interacción con la Base de Datos (PostgreSQL)
 
-- El backend accede a una instancia de **PostgreSQL en AWS** (por ejemplo, RDS).
+- El backend accede a una instancia de **PostgreSQL en AWS**.
 - Toda la persistencia se gestiona aquí: usuarios, votos, resultados, etc.
 
 ## 7. Devolución de la respuesta
