@@ -27,7 +27,7 @@
 
 ## Infraestructura y despliegue
 
-El despliegue en producción se gestiona con Terraform y AWS, y se ejecuta automáticamente mediante una pipeline CI/CD.
+El despliegue se gestiona con Terraform y AWS, y se ejecuta automáticamente mediante una pipeline CI/CD.
 
 ### Requisitos
 - Tener configurado el AWS CLI (solo si se va a desplegar manualmente)
